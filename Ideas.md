@@ -19,4 +19,6 @@ I would like for the script to do at least the following.
 1. Open the new copy of the template.
 1. Replace Template Placeholders with the stored user information
 
-Any additional features other than the above are acceptable as long as the process above is completed
+Any additional features other than the above are acceptable as long as the process above is completed. 
+
+**Implementations in other scripting or programming languages acceptable.**
